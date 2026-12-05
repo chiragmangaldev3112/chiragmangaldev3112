@@ -12,6 +12,13 @@ I build tools that make AI coding agents and AI assistants dependable. My main p
 - Blog: <https://www.triazz.com/>
 <!-- aboutme-list-end -->
 
+<!-- skills-start -->
+- Languages: TypeScript, Go, Shell
+- Frontend: React
+- Backend: Node.js
+- AI tooling: Claude Code, MCP, Ollama
+<!-- skills-end -->
+
 ## What I work on
 
 - **[Agent Playbooks](https://github.com/chiragmangaldev3112/agent-playbooks)**: portable engineering workflows for Claude Code, Cursor, Codex, Copilot, Gemini CLI and more. One install, no account, Ed25519-signed releases.

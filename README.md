@@ -9,7 +9,7 @@ I build tools that make AI coding agents and AI assistants dependable. My main p
 - Building: Agent Playbooks (open source) and Triazz
 - Open source: NVIDIA SkillSpector and NVIDIA gontainer
 - Languages: TypeScript, Go, Shell
-- Blog: <https://www.triazz.com/>
+- Blog: https://www.triazz.com/
 <!-- aboutme-list-end -->
 
 <!-- skills-start -->
